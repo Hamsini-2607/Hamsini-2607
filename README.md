@@ -6,8 +6,8 @@
 </a>
 
 <p align="center">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
-    <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+  <a href="https://github.com/Hamsini-2607">
+    <img src="https://komarev.com/ghpvc/?username=Hamsini-2607&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="Profile Views" />
   </a>
 </p>
 
@@ -15,16 +15,15 @@
 
 ---
 
-### 🌐 Coding Profiles
+### 🌐  Profiles
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/YOUR_LEETCODE_USERNAME/)
-[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-298D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/user/YOUR_GFG_USERNAME/)
-[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/YOUR_CF_USERNAME)
-[![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/YOUR_HR_USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN_USERNAME)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hamsini-2607)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/hamagain/)
+[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-298D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/user/hamsamag1/)
+[![NeetCode](https://img.shields.io/badge/NeetCode-2B3137?style=for-the-badge&logo=leetcode&logoColor=2EC866)](https://nSolarZoroark432/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hamsinirapalli2008)
 
 </div>
 
@@ -39,7 +38,7 @@
 <br />
 
 <!-- Frameworks, Databases & Tools -->
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,mysql,git,github,vscode,linux" alt="Tools & Frameworks" />
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,python,html,css,javascript,c++,mysql,git,github,vscode" alt="Tools & Frameworks" />
 
 </div>
 
@@ -56,21 +55,21 @@
 <br />
 
 <!-- GitHub Streak Stats -->
-<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=Hamsini-2607E&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 <br />
 
 <!-- Contribution Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Hamsini-2607&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
 
 </div>
 
 ---
 
-### 🧩 LeetCode Live Stats Card (Optional)
+### 🧩 Coding profile(s)
 
 <div align="center">
 
-<img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=nord&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" />
+<img src="https://leetcard.jacoblin.cool/hamagain?theme=nord&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" />
 
 </div>
