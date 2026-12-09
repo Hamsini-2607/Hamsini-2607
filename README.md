@@ -1,54 +1,76 @@
 <div align="center">
 
-# 🚀 [Project Name]
+<!-- Animated Typing Header -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hey+there%2C+I'm+%5BYour+Name%5D+%F0%9F%91%8B;DSA+Grinder+%7C+Problem+Solver;Building+Cool+Stuff+with+Code" alt="Typing SVG" />
+</a>
 
-**[One-line punchy summary of what your project does and why it’s useful.]**
-
-[![GitHub Stars](https://img.shields.io/github/stars/[username]/[repo]?style=for-the-badge)](https://github.com/[username]/[repo]/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/[username]/[repo]?style=for-the-badge)](https://github.com/[username]/[repo]/network/members)
-[![GitHub Issues](https://img.shields.io/github/issues/[username]/[repo]?style=for-the-badge)](https://github.com/[username]/[repo]/issues)
-[![License](https://img.shields.io/github/license/[username]/[repo]?style=for-the-badge)](LICENSE)
-
-<!-- Optional: Add a banner image or demo GIF -->
-<!-- ![Demo](assets/demo.gif) -->
+<p align="center">
+  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+    <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+  </a>
+</p>
 
 </div>
 
 ---
 
-## ✨ Features
+### 🌐 Coding Profiles
 
-* **Fast & Lightweight:** Built for speed without unnecessary bloat.
-* **Clean Architecture:** Easy to read, extend, and maintain.
-* **Developer Friendly:** Clear setup, sensible defaults, and helpful errors.
+<div align="center">
 
----
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/YOUR_LEETCODE_USERNAME/)
+[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-298D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/user/YOUR_GFG_USERNAME/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/YOUR_CF_USERNAME)
+[![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/YOUR_HR_USERNAME)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN_USERNAME)
 
-## 🛠️ Tech Stack
-
-| Layer | Technology | Purpose |
-| :--- | :--- | :--- |
-| **Core** | [e.g., Python 3 / C++ / TypeScript] | Main application logic |
-| **Tools** | [e.g., Git, Docker, Make] | Workflow, build, and testing |
+</div>
 
 ---
 
-## 📦 Getting Started
+### 🛠️ Tech Stack
 
-### Prerequisites
+<div align="center">
 
-Make sure you have the following installed:
-* [Tool/Runtime 1, e.g., Python 3.11+]
-* [Tool/Runtime 2, e.g., Git]
+<!-- Languages -->
+<img src="https://skillicons.dev/icons?i=cpp,c,py,java,js,ts,html,css" alt="Languages" />
+<br />
 
-### Installation
+<!-- Frameworks, Databases & Tools -->
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,mysql,git,github,vscode,linux" alt="Tools & Frameworks" />
 
-```bash
-# 1. Clone the repository
-git clone [https://github.com/](https://github.com/)[username]/[repo].git
+</div>
 
-# 2. Move into the project folder
-cd [repo]
+---
 
-# 3. Install dependencies & run
-[your install/run command]
+### 📊 GitHub Activity Dashboard
+
+<div align="center">
+
+<!-- GitHub Stats & Most Used Languages -->
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br />
+
+<!-- GitHub Streak Stats -->
+<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+<br />
+
+<!-- Contribution Activity Graph -->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
+
+</div>
+
+---
+
+### 🧩 LeetCode Live Stats Card (Optional)
+
+<div align="center">
+
+<img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=nord&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" />
+
+</div>
