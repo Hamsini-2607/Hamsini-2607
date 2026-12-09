@@ -22,7 +22,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hamsini-2607)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/hamagain/)
 [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-298D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/user/hamsamag1/)
-[![NeetCode](https://img.shields.io/badge/NeetCode-2B3137?style=for-the-badge&logo=leetcode&logoColor=2EC866)](https://nSolarZoroark432/)
+[![NeetCode](https://img.shields.io/badge/NeetCode-2B3137?style=for-the-badge&logo=leetcode&logoColor=2EC866)](https://SolarZoroark432/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hamsinirapalli2008)
 
 </div>
