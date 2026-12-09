@@ -2,7 +2,7 @@
 
 <!-- Animated Typing Header -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hey+there%2C+I'm+%5BYour+Name%5D+%F0%9F%91%8B;DSA+Grinder+%7C+Problem+Solver;Building+Cool+Stuff+with+Code" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hey+there%2C+I'm+%5BHamsini%5D+%F0%9F%91%8B;DSA+Grinder+%7C+Problem+Solver;Building+Cool+Stuff+with+Code" alt="Typing SVG" />
 </a>
 
 <p align="center">
@@ -38,7 +38,7 @@
 <br />
 
 <!-- Frameworks, Databases & Tools -->
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,python,html,css,javascript,c++,mysql,git,github,vscode" alt="Tools & Frameworks" />
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,c++,mysql,git,github,vscode" alt="Tools & Frameworks" />
 
 </div>
 
@@ -49,8 +49,8 @@
 <div align="center">
 
 <!-- GitHub Stats & Most Used Languages -->
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Hamsini-2607&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hamsini-2607&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br />
 
